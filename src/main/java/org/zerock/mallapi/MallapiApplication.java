@@ -5,8 +5,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class MallapiApplication {
-
+	
 	public static void main(String[] args) {
+		// test comment
 		SpringApplication.run(MallapiApplication.class, args);
 	}
 }
